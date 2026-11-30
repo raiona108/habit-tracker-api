@@ -15,7 +15,7 @@ To run the application in development mode use `npm run dev`
 To run the application in production mode use `npm start`
 
 ## Deployed Application
-
+https://habit-tracker-api-sepia.vercel.app/
 
 ## Documentation
 Documentation can be found here:
